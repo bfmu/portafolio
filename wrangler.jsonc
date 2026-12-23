@@ -1,0 +1,15 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "portafolio",
+  "compatibility_date": "2026-12-01",
+  // Static site: Cloudflare serves the Astro build output directly.
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "portafolio.bfmu.dev",
+      "custom_domain": true
+    }
+  ]
+}

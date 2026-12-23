@@ -53,7 +53,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <!-- footer line -->
   <line x1="80" y1="555" x2="1120" y2="555" stroke="#313244" stroke-dasharray="4 4"/>
   <text x="80" y="585" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#cba6f7">
-    bfmu.dev
+    portafolio.bfmu.dev
   </text>
   <text x="1120" y="585" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#6c7086" text-anchor="end">
     portfolio v2 · IDE rewrite

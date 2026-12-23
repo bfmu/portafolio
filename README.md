@@ -2,7 +2,7 @@
 
 A static portfolio built as a VS Code-flavoured IDE: **Astro + Tailwind**, **Catppuccin Mocha** palette, **Cascadia Code** typography, full ES/EN bilingual support and per-project case-study pages.
 
-Live at <https://bfmu.dev>.
+Live at <https://portafolio.bfmu.dev>.
 
 ## Stack
 
